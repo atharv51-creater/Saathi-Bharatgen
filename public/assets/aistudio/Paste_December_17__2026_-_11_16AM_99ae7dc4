@@ -1,0 +1,501 @@
+Page: Desa Digital Premium Portal
+
+```html
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desa Digital - Portal Resmi Kelembagaan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2d5016;
+            --accent: #d4af37;
+            --bg-light: #f5f5f5;
+            --glass: rgba(255, 255, 255, 0.7);
+            --font-main: 'Poppins', sans-serif;
+        }
+
+        * {
+            font-family: var(--font-main);
+            scroll-behavior: smooth;
+        }
+
+        .glass-header {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .hover-lift {
+            transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .mega-menu {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease-out;
+            transform: translateY(10px);
+        }
+
+        .group:hover .mega-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1500382017468-9049fee790ce?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .stat-card-border-green {
+            border-bottom: 4px solid var(--primary);
+        }
+
+        .stat-card-border-gold {
+            border-bottom: 4px solid var(--accent);
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(20px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .animate-slide-up {
+            animation: slideUp 0.6s ease-out forwards;
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen bg-[#f5f5f5] text-slate-800 relative" data-sd-id="1">
+        <!-- Sticky Header -->
+        <header class="sticky top-0 z-50 glass-header h-20 flex items-center" data-sd-id="2">
+            <div class="container mx-auto px-6 lg:px-12 flex items-center justify-between" data-sd-id="3">
+                <!-- Logo Section -->
+                <div class="flex items-center space-x-3" data-sd-id="4">
+                    <div class="w-10 h-10 bg-[#2d5016] rounded-xl flex items-center justify-center" data-sd-id="5">
+                        <iconify-icon icon="lucide:landmark" class="text-white text-2xl"></iconify-icon>
+                    </div>
+                    <div class="flex flex-col leading-tight" data-sd-id="6">
+                        <span class="text-[#2d5016] font-bold text-lg tracking-tight" data-sd-id="7">KABUPATEN INDAH</span>
+                        <span class="text-slate-500 text-[10px] uppercase font-semibold tracking-widest" data-sd-id="8">Desa Mandiri Sejahtera</span>
+                    </div>
+                </div>
+
+                <!-- Main Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8" data-sd-id="9">
+                    <a href="#" id="nav-home" class="text-slate-800 font-medium hover:text-[#2d5016] transition-colors" data-sd-id="10">Beranda</a>
+                    <div class="group relative py-7" data-sd-id="11">
+                        <button id="nav-profile" class="flex items-center space-x-1 text-slate-800 font-medium hover:text-[#2d5016] transition-colors" data-sd-id="12">
+                            <span data-sd-id="13">Profil Desa</span>
+                            <iconify-icon icon="lucide:chevron-down" class="text-sm"></iconify-icon>
+                        </button>
+                        <!-- Mega Menu -->
+                        <div class="mega-menu absolute top-full left-1/2 -translate-x-1/2 w-[800px] bg-white rounded-b-2xl shadow-2xl border-t-4 border-[#d4af37] p-8 grid grid-cols-4 gap-8" data-sd-id="14">
+                            <div data-sd-id="15">
+                                <h4 class="text-[#2d5016] font-bold text-xs uppercase mb-4 tracking-widest" data-sd-id="16">Sejarah</h4>
+                                <ul class="space-y-3" data-sd-id="17">
+                                    <li data-sd-id="18"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="19">Asal Usul Desa</a></li>
+                                    <li data-sd-id="20"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="21">Legenda Rakyat</a></li>
+                                    <li data-sd-id="22"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="23">Masa Kolonial</a></li>
+                                </ul>
+                            </div>
+                            <div data-sd-id="24">
+                                <h4 class="text-[#2d5016] font-bold text-xs uppercase mb-4 tracking-widest" data-sd-id="25">Pemerintahan</h4>
+                                <ul class="space-y-3" data-sd-id="26">
+                                    <li data-sd-id="27"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="28">Struktur Organisasi</a></li>
+                                    <li data-sd-id="29"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="30">Visi &amp; Misi</a></li>
+                                    <li data-sd-id="31"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="32">RPJM Desa</a></li>
+                                </ul>
+                            </div>
+                            <div data-sd-id="33">
+                                <h4 class="text-[#2d5016] font-bold text-xs uppercase mb-4 tracking-widest" data-sd-id="34">Data Desa</h4>
+                                <ul class="space-y-3" data-sd-id="35">
+                                    <li data-sd-id="36"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="37">Demografi</a></li>
+                                    <li data-sd-id="38"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="39">Geografis</a></li>
+                                    <li data-sd-id="40"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="41">Peta Wilayah</a></li>
+                                </ul>
+                            </div>
+                            <div data-sd-id="42">
+                                <h4 class="text-[#2d5016] font-bold text-xs uppercase mb-4 tracking-widest" data-sd-id="43">Informasi</h4>
+                                <ul class="space-y-3" data-sd-id="44">
+                                    <li data-sd-id="45"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="46">Berita Terbaru</a></li>
+                                    <li data-sd-id="47"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="48">Pengumuman</a></li>
+                                    <li data-sd-id="49"><a href="#" class="text-sm text-slate-500 hover:text-[#2d5016]" data-sd-id="50">Galeri Foto</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" id="nav-services" class="text-slate-800 font-medium hover:text-[#2d5016] transition-colors" data-sd-id="51">Layanan Publik</a>
+                    <a href="#" id="nav-transparency" class="text-slate-800 font-medium hover:text-[#2d5016] transition-colors" data-sd-id="52">Transparansi</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="flex items-center space-x-4" data-sd-id="53">
+                    <div class="relative hidden md:block" data-sd-id="54">
+                        <input type="text" placeholder="Cari informasi..." class="bg-white/50 border border-slate-200 rounded-full py-2 px-5 pl-10 text-sm focus:outline-none focus:ring-2 focus:ring-[#2d5016]/20 w-64" data-sd-id="55">
+                        <iconify-icon icon="lucide:search" class="absolute left-4 top-2.5 text-slate-400"></iconify-icon>
+                    </div>
+                    <button id="theme-toggle" class="w-10 h-10 rounded-full flex items-center justify-center bg-white/50 border border-slate-200 text-slate-600 hover:bg-white" data-sd-id="56">
+                        <iconify-icon icon="lucide:sun" class="text-xl"></iconify-icon>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="relative h-screen min-h-[700px] flex flex-col justify-center hero-gradient" data-sd-id="57">
+            <div class="absolute top-10 left-12 z-20 hidden lg:block" data-sd-id="58">
+                <nav class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-widest text-slate-300" data-sd-id="59">
+                    <a href="#" class="hover:text-white" data-sd-id="60">Beranda</a>
+                    <span data-sd-id="61">/</span>
+                    <span class="text-white" data-sd-id="62">Profil Wilayah</span>
+                </nav>
+            </div>
+            
+            <div class="container mx-auto px-6 lg:px-12 z-10" data-sd-id="63">
+                <div class="max-w-4xl" data-sd-id="64">
+                    <span class="inline-block text-[#d4af37] text-lg font-semibold tracking-widest uppercase mb-4 animate-slide-up" data-sd-id="65">Gerbang Digital Masa Depan</span>
+                    <h1 class="text-5xl lg:text-7xl font-bold text-white leading-[1.1] mb-8 animate-slide-up" style="animation-delay: 0.1s" data-sd-id="66">
+                        Inovasi Terpadu Untuk <br> <span class="text-[#d4af37]" data-sd-id="67">Kesejahteraan Rakyat.</span>
+                    </h1>
+                    <p class="text-lg lg:text-xl text-slate-200 max-w-2xl mb-12 animate-slide-up" style="animation-delay: 0.2s" data-sd-id="68">
+                        Mewujudkan tata kelola pemerintahan desa yang transparan, akuntabel, dan berbasis teknologi informasi untuk pelayanan publik yang lebih prima.
+                    </p>
+                    <div class="flex flex-wrap gap-4 animate-slide-up" style="animation-delay: 0.3s" data-sd-id="69">
+                        <a href="#" id="cta-primary" class="px-8 py-4 bg-[#d4af37] text-white font-bold rounded-xl hover:bg-[#b8962d] transition-all flex items-center space-x-2" data-sd-id="70">
+                            <span data-sd-id="71">Layanan Mandiri</span>
+                            <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                        </a>
+                        <a href="#" id="cta-ghost-1" class="px-8 py-4 bg-white/10 backdrop-blur-md border border-white/20 text-white font-bold rounded-xl hover:bg-white/20 transition-all" data-sd-id="72">Potensi Desa</a>
+                        <a href="#" id="cta-ghost-2" class="px-8 py-4 bg-white/10 backdrop-blur-md border border-white/20 text-white font-bold rounded-xl hover:bg-white/20 transition-all" data-sd-id="73">Struktur Pemdes</a>
+                        <a href="#" id="cta-ghost-3" class="px-8 py-4 bg-white/10 backdrop-blur-md border border-white/20 text-white font-bold rounded-xl hover:bg-white/20 transition-all" data-sd-id="74">Kontak Kami</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Dashboard Cards -->
+        <section class="relative z-20 container mx-auto px-6 lg:px-12 -mt-16" data-sd-id="75">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" data-sd-id="76">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift stat-card-border-green" data-sd-id="77">
+                    <div class="flex flex-col items-center text-center" data-sd-id="78">
+                        <div class="w-16 h-16 rounded-full bg-[#2d5016]/10 flex items-center justify-center mb-6" data-sd-id="79">
+                            <iconify-icon icon="lucide:users" class="text-3xl text-[#2d5016]"></iconify-icon>
+                        </div>
+                        <div class="text-3xl font-bold text-slate-800 mb-2" data-sd-id="80">12.482</div>
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-widest" data-sd-id="81">Total Penduduk</div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift stat-card-border-gold" data-sd-id="82">
+                    <div class="flex flex-col items-center text-center" data-sd-id="83">
+                        <div class="w-16 h-16 rounded-full bg-[#d4af37]/10 flex items-center justify-center mb-6" data-sd-id="84">
+                            <iconify-icon icon="lucide:briefcase" class="text-3xl text-[#d4af37]"></iconify-icon>
+                        </div>
+                        <div class="text-3xl font-bold text-slate-800 mb-2" data-sd-id="85">350+</div>
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-widest" data-sd-id="86">UMKM Lokal</div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift stat-card-border-green" data-sd-id="87">
+                    <div class="flex flex-col items-center text-center" data-sd-id="88">
+                        <div class="w-16 h-16 rounded-full bg-[#2d5016]/10 flex items-center justify-center mb-6" data-sd-id="89">
+                            <iconify-icon icon="lucide:graduation-cap" class="text-3xl text-[#2d5016]"></iconify-icon>
+                        </div>
+                        <div class="text-3xl font-bold text-slate-800 mb-2" data-sd-id="90">12</div>
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-widest" data-sd-id="91">Fasilitas Pendidikan</div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover-lift stat-card-border-gold" data-sd-id="92">
+                    <div class="flex flex-col items-center text-center" data-sd-id="93">
+                        <div class="w-16 h-16 rounded-full bg-[#d4af37]/10 flex items-center justify-center mb-6" data-sd-id="94">
+                            <iconify-icon icon="lucide:heart-pulse" class="text-3xl text-[#d4af37]"></iconify-icon>
+                        </div>
+                        <div class="text-3xl font-bold text-slate-800 mb-2" data-sd-id="95">4.8</div>
+                        <div class="text-xs font-bold text-slate-500 uppercase tracking-widest" data-sd-id="96">Indeks Kesehatan</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Visualization Section -->
+        <section class="py-24 lg:py-32 container mx-auto px-6 lg:px-12" data-sd-id="97">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start" data-sd-id="98">
+                <!-- Left: Analytics Chart -->
+                <div class="glass-card p-10 rounded-[24px] shadow-sm" data-sd-id="99">
+                    <div class="flex items-center justify-between mb-10" data-sd-id="100">
+                        <h3 class="text-2xl font-bold text-[#2d5016]" data-sd-id="101">Demografi Penduduk</h3>
+                        <iconify-icon icon="lucide:pie-chart" class="text-2xl text-slate-400"></iconify-icon>
+                    </div>
+                    <div class="aspect-square relative max-w-sm mx-auto mb-10" data-sd-id="102">
+                        <!-- Simplified SVG representation of a Doughnut Chart -->
+                        <svg viewBox="0 0 100 100" class="w-full h-full transform -rotate-90" data-sd-id="103">
+                            <circle cx="50" cy="50" r="40" fill="transparent" stroke="#3b82f6" stroke-width="12" stroke-dasharray="140 251.2"></circle>
+                            <circle cx="50" cy="50" r="40" fill="transparent" stroke="#ec4899" stroke-width="12" stroke-dasharray="111.2 251.2" stroke-dashoffset="-140"></circle>
+                        </svg>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center" data-sd-id="104">
+                            <span class="text-4xl font-bold text-slate-800" data-sd-id="105">12k</span>
+                            <span class="text-[10px] font-bold text-slate-400 uppercase" data-sd-id="106">Jiwa</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-center space-x-8" data-sd-id="107">
+                        <div class="flex items-center space-x-2" data-sd-id="108">
+                            <span class="w-3 h-3 rounded-full bg-blue-500" data-sd-id="109"></span>
+                            <span class="text-sm font-medium text-slate-600" data-sd-id="110">Laki-laki (56%)</span>
+                        </div>
+                        <div class="flex items-center space-x-2" data-sd-id="111">
+                            <span class="w-3 h-3 rounded-full bg-pink-500" data-sd-id="112"></span>
+                            <span class="text-sm font-medium text-slate-600" data-sd-id="113">Perempuan (44%)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Infrastructure Status -->
+                <div class="glass-card p-10 rounded-[24px] shadow-sm" data-sd-id="114">
+                    <div class="flex items-center justify-between mb-10" data-sd-id="115">
+                        <h3 class="text-2xl font-bold text-[#2d5016]" data-sd-id="116">Kesiapan Infrastruktur</h3>
+                        <iconify-icon icon="lucide:activity" class="text-2xl text-slate-400"></iconify-icon>
+                    </div>
+                    <div class="space-y-8" data-sd-id="117">
+                        <div class="space-y-2" data-sd-id="118">
+                            <div class="flex justify-between text-sm" data-sd-id="119">
+                                <span class="font-bold text-slate-700" data-sd-id="120">Jaringan Internet Desa</span>
+                                <span class="font-bold text-green-500" data-sd-id="121">92% Optimal</span>
+                            </div>
+                            <div class="h-3 bg-slate-100 rounded-full overflow-hidden" data-sd-id="122">
+                                <div class="h-full bg-green-500 rounded-full" style="width: 92%" data-sd-id="123"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2" data-sd-id="124">
+                            <div class="flex justify-between text-sm" data-sd-id="125">
+                                <span class="font-bold text-slate-700" data-sd-id="126">Fasilitas Listrik Umum</span>
+                                <span class="font-bold text-green-500" data-sd-id="127">98% Optimal</span>
+                            </div>
+                            <div class="h-3 bg-slate-100 rounded-full overflow-hidden" data-sd-id="128">
+                                <div class="h-full bg-green-500 rounded-full" style="width: 98%" data-sd-id="129"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2" data-sd-id="130">
+                            <div class="flex justify-between text-sm" data-sd-id="131">
+                                <span class="font-bold text-slate-700" data-sd-id="132">Sarana Irigasi Pertanian</span>
+                                <span class="font-bold text-red-500" data-sd-id="133">45% Perlu Perbaikan</span>
+                            </div>
+                            <div class="h-3 bg-slate-100 rounded-full overflow-hidden" data-sd-id="134">
+                                <div class="h-full bg-red-500 rounded-full" style="width: 45%" data-sd-id="135"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2" data-sd-id="136">
+                            <div class="flex justify-between text-sm" data-sd-id="137">
+                                <span class="font-bold text-slate-700" data-sd-id="138">Akses Jalan Utama</span>
+                                <span class="font-bold text-green-500" data-sd-id="139">88% Optimal</span>
+                            </div>
+                            <div class="h-3 bg-slate-100 rounded-full overflow-hidden" data-sd-id="140">
+                                <div class="h-full bg-green-500 rounded-full" style="width: 88%" data-sd-id="141"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities Grid -->
+        <section class="py-24 bg-white" data-sd-id="142">
+            <div class="container mx-auto px-6 lg:px-12" data-sd-id="143">
+                <div class="text-center mb-16" data-sd-id="144">
+                    <span class="text-[#d4af37] font-bold text-xs uppercase tracking-[0.2em]" data-sd-id="145">Layanan Publik</span>
+                    <h2 class="text-4xl font-bold text-[#2d5016] mt-3" data-sd-id="146">Fasilitas Unggulan Desa</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-sd-id="147">
+                    <!-- Service 1 -->
+                    <a href="#" id="svc-health" class="flex items-center space-x-6 p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover-lift" data-sd-id="148">
+                        <div class="flex-shrink-0 w-16 h-16 rounded-xl bg-blue-50 flex items-center justify-center" data-sd-id="149">
+                            <iconify-icon icon="lucide:hospital" class="text-3xl text-blue-600"></iconify-icon>
+                        </div>
+                        <div data-sd-id="150">
+                            <h4 class="font-bold text-slate-800 text-lg" data-sd-id="151">Puskesdes Terpadu</h4>
+                            <p class="text-sm text-slate-500" data-sd-id="152">Layanan kesehatan 24 jam untuk warga.</p>
+                        </div>
+                    </a>
+                    <!-- Service 2 -->
+                    <a href="#" id="svc-wifi" class="flex items-center space-x-6 p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover-lift" data-sd-id="153">
+                        <div class="flex-shrink-0 w-16 h-16 rounded-xl bg-green-50 flex items-center justify-center" data-sd-id="154">
+                            <iconify-icon icon="lucide:wifi" class="text-3xl text-green-600"></iconify-icon>
+                        </div>
+                        <div data-sd-id="155">
+                            <h4 class="font-bold text-slate-800 text-lg" data-sd-id="156">Balai Internet Gratis</h4>
+                            <p class="text-sm text-slate-500" data-sd-id="157">Akses internet kecepatan tinggi untuk umum.</p>
+                        </div>
+                    </a>
+                    <!-- Service 3 -->
+                    <a href="#" id="svc-book" class="flex items-center space-x-6 p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover-lift" data-sd-id="158">
+                        <div class="flex-shrink-0 w-16 h-16 rounded-xl bg-amber-50 flex items-center justify-center" data-sd-id="159">
+                            <iconify-icon icon="lucide:book-open" class="text-3xl text-amber-600"></iconify-icon>
+                        </div>
+                        <div data-sd-id="160">
+                            <h4 class="font-bold text-slate-800 text-lg" data-sd-id="161">Perpustakaan Desa</h4>
+                            <p class="text-sm text-slate-500" data-sd-id="162">Koleksi literasi digital dan fisik lengkap.</p>
+                        </div>
+                    </a>
+                    <!-- Service 4 -->
+                    <a href="#" id="svc-sport" class="flex items-center space-x-6 p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover-lift" data-sd-id="163">
+                        <div class="flex-shrink-0 w-16 h-16 rounded-xl bg-purple-50 flex items-center justify-center" data-sd-id="164">
+                            <iconify-icon icon="lucide:trophy" class="text-3xl text-purple-600"></iconify-icon>
+                        </div>
+                        <div data-sd-id="165">
+                            <h4 class="font-bold text-slate-800 text-lg" data-sd-id="166">Gelora Olahraga</h4>
+                            <p class="text-sm text-slate-500" data-sd-id="167">Fasilitas olahraga multifungsi modern.</p>
+                        </div>
+                    </a>
+                    <!-- Service 5 -->
+                    <a href="#" id="svc-bank" class="flex items-center space-x-6 p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover-lift" data-sd-id="168">
+                        <div class="flex-shrink-0 w-16 h-16 rounded-xl bg-rose-50 flex items-center justify-center" data-sd-id="169">
+                            <iconify-icon icon="lucide:banknote" class="text-3xl text-rose-600"></iconify-icon>
+                        </div>
+                        <div data-sd-id="170">
+                            <h4 class="font-bold text-slate-800 text-lg" data-sd-id="171">BUMDes Center</h4>
+                            <p class="text-sm text-slate-500" data-sd-id="172">Pusat pengembangan ekonomi masyarakat.</p>
+                        </div>
+                    </a>
+                    <!-- Service 6 -->
+                    <a href="#" id="svc-recycle" class="flex items-center space-x-6 p-6 rounded-2xl border border-slate-100 bg-slate-50/50 hover-lift" data-sd-id="173">
+                        <div class="flex-shrink-0 w-16 h-16 rounded-xl bg-teal-50 flex items-center justify-center" data-sd-id="174">
+                            <iconify-icon icon="lucide:recycle" class="text-3xl text-teal-600"></iconify-icon>
+                        </div>
+                        <div data-sd-id="175">
+                            <h4 class="font-bold text-slate-800 text-lg" data-sd-id="176">Bank Sampah</h4>
+                            <p class="text-sm text-slate-500" data-sd-id="177">Pengelolaan limbah ramah lingkungan.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Visitor Pulse -->
+        <div class="fixed bottom-8 left-8 z-[60]" data-sd-id="178">
+            <div class="glass-card px-5 py-3 rounded-full shadow-2xl border border-white/50 flex items-center space-x-4" data-sd-id="179">
+                <div class="flex items-center space-x-3" data-sd-id="180">
+                    <div class="relative flex h-3 w-3" data-sd-id="181">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75" data-sd-id="182"></span>
+                        <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500" data-sd-id="183"></span>
+                    </div>
+                    <span class="text-sm font-bold text-slate-700 whitespace-nowrap" data-sd-id="184">LIVE MONITOR</span>
+                </div>
+                <div class="h-4 w-[1px] bg-slate-300" data-sd-id="185"></div>
+                <div class="text-sm font-medium text-slate-500" data-sd-id="186">
+                    Pengunjung: <span class="text-[#2d5016] font-bold" data-sd-id="187">1,248</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-[#0a1a05] text-white pt-24 pb-12" data-sd-id="188">
+            <div class="container mx-auto px-6 lg:px-12" data-sd-id="189">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20" data-sd-id="190">
+                    <!-- Column 1: Brand -->
+                    <div data-sd-id="191">
+                        <div class="flex items-center space-x-3 mb-8" data-sd-id="192">
+                            <div class="w-10 h-10 bg-[#d4af37] rounded-xl flex items-center justify-center" data-sd-id="193">
+                                <iconify-icon icon="lucide:landmark" class="text-white text-2xl"></iconify-icon>
+                            </div>
+                            <div class="flex flex-col leading-tight" data-sd-id="194">
+                                <span class="text-white font-bold text-lg tracking-tight" data-sd-id="195">KABUPATEN INDAH</span>
+                                <span class="text-[#d4af37] text-[10px] uppercase font-semibold tracking-widest" data-sd-id="196">Desa Mandiri Sejahtera</span>
+                            </div>
+                        </div>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-8" data-sd-id="197">
+                            Portal informasi terintegrasi untuk masyarakat Desa Mandiri Sejahtera. Berkomitmen untuk kemajuan dan transparansi publik.
+                        </p>
+                        <div class="flex space-x-4" data-sd-id="198">
+                            <a href="#" id="social-fb" class="w-10 h-10 rounded-full bg-white/5 hover:bg-[#d4af37] transition-all flex items-center justify-center" data-sd-id="199">
+                                <iconify-icon icon="lucide:facebook" class="text-lg"></iconify-icon>
+                            </a>
+                            <a href="#" id="social-ig" class="w-10 h-10 rounded-full bg-white/5 hover:bg-[#d4af37] transition-all flex items-center justify-center" data-sd-id="200">
+                                <iconify-icon icon="lucide:instagram" class="text-lg"></iconify-icon>
+                            </a>
+                            <a href="#" id="social-tw" class="w-10 h-10 rounded-full bg-white/5 hover:bg-[#d4af37] transition-all flex items-center justify-center" data-sd-id="201">
+                                <iconify-icon icon="lucide:twitter" class="text-lg"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Quick Links -->
+                    <div data-sd-id="202">
+                        <h4 class="text-lg font-bold mb-8 text-[#d4af37]" data-sd-id="203">Tautan Cepat</h4>
+                        <ul class="space-y-4" data-sd-id="204">
+                            <li data-sd-id="205"><a href="#" id="footer-link-1" class="text-slate-400 hover:text-white transition-colors text-sm" data-sd-id="206">Layanan E-Government</a></li>
+                            <li data-sd-id="207"><a href="#" id="footer-link-2" class="text-slate-400 hover:text-white transition-colors text-sm" data-sd-id="208">Pengaduan Masyarakat</a></li>
+                            <li data-sd-id="209"><a href="#" id="footer-link-3" class="text-slate-400 hover:text-white transition-colors text-sm" data-sd-id="210">Cek Status Surat</a></li>
+                            <li data-sd-id="211"><a href="#" id="footer-link-4" class="text-slate-400 hover:text-white transition-colors text-sm" data-sd-id="212">Jadwal Kegiatan Desa</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Contact -->
+                    <div data-sd-id="213">
+                        <h4 class="text-lg font-bold mb-8 text-[#d4af37]" data-sd-id="214">Hubungi Kami</h4>
+                        <ul class="space-y-6" data-sd-id="215">
+                            <li class="flex items-start space-x-4" data-sd-id="216">
+                                <iconify-icon icon="lucide:map-pin" class="text-xl text-[#d4af37] mt-1"></iconify-icon>
+                                <span class="text-slate-400 text-sm" data-sd-id="217">Jl. Utama No. 12, Kec. Sejahtera, Kab. Indah, 12345</span>
+                            </li>
+                            <li class="flex items-center space-x-4" data-sd-id="218">
+                                <iconify-icon icon="lucide:phone" class="text-xl text-[#d4af37]"></iconify-icon>
+                                <span class="text-slate-400 text-sm" data-sd-id="219">+62 (21) 555-0123</span>
+                            </li>
+                            <li class="flex items-center space-x-4" data-sd-id="220">
+                                <iconify-icon icon="lucide:mail" class="text-xl text-[#d4af37]"></iconify-icon>
+                                <span class="text-slate-400 text-sm" data-sd-id="221">kontak@desamandiri.go.id</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Map -->
+                    <div data-sd-id="222">
+                        <h4 class="text-lg font-bold mb-8 text-[#d4af37]" data-sd-id="223">Lokasi Kantor</h4>
+                        <div class="h-48 w-full bg-slate-800 rounded-2xl overflow-hidden grayscale hover:grayscale-0 transition-all" data-sd-id="224">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126932.99042646399!2d106.7891559!3d-6.1753924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d2db4466ed%3A0x6b631d8c117d692d!2sJakarta%20Pusat%2C%20Kota%20Jakarta%20Pusat%2C%20Daerah%20Khusus%20Ibukota%20Jakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-sd-id="225"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-slate-500 text-xs" data-sd-id="226">
+                    <p data-sd-id="227">© 2024 Pemerintah Desa Mandiri Sejahtera. Seluruh Hak Cipta Dilindungi.</p>
+                    <div class="flex space-x-8 mt-4 md:mt-0" data-sd-id="228">
+                        <a href="#" id="policy-privacy" class="hover:text-white" data-sd-id="229">Kebijakan Privasi</a>
+                        <a href="#" id="policy-terms" class="hover:text-white" data-sd-id="230">Syarat &amp; Ketentuan</a>
+                        <a href="#" id="policy-sitemap" class="hover:text-white" data-sd-id="231">Peta Situs</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body></html>
+```
+
+Please reference this design and implement it into our codebase; Try to understand the structure, which part of our codebase is relevant and implement
