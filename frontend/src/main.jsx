@@ -49,7 +49,7 @@ function App() {
   const [category, setCategory] = useState("");
   const [answerLang, setAnswerLang] = useState(getInitialAnswerLang);
 
-  const [activeView, setActiveView] = useState("browse");
+  const [activeView, setActiveView] = useState("search");
   const [browseCategory, setBrowseCategory] = useState("");
   const [searchResults, setSearchResults] = useState(null);
   const [lastSearchedQuery, setLastSearchedQuery] = useState("");
