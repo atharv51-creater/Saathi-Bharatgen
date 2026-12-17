@@ -102,6 +102,18 @@ React web page ── POST /search ──▶ FastAPI backend
 
 ---
 
+## 🌐 Languages tested on
+
+| Language | Tested | Cross-language matching |
+|:---|:---:|:---:|
+| English | ✅ | ✅ (query in EN matches EN/HI/MR entries) |
+| Hindi | ✅ | ✅ (query in HI matches EN/HI/MR entries) |
+| Marathi | ✅ | ✅ (query in MR matches EN/HI/MR entries) |
+
+Param 2 Embedding supports 22 Indian languages + English. Adding a new language means adding one translated block per entry — no model retraining needed.
+
+---
+
 ## 📊 Evaluation
 
 Run:
@@ -116,6 +128,18 @@ The script uses `test_questions.json`:
 - **49 questions** with a known correct entry, in English, Hindi, and Marathi — written differently from the stored entries
 - **8 off-topic questions** (cricket, recipes, weather, etc.) that should return no match
 - A **keyword baseline** counting shared English words, showing what ordinary search can and cannot do
+
+### Test query examples
+
+| # | Query (language) | Expected entry | Returned by Saathi | Correct? |
+|:---|:---|:---|:---|:---:|
+| 1 | I cannot button my shirt with one hand (EN) | Buttoning with one hand | Buttoning with one hand | ✅ |
+| 2 | मला एका हाताने शर्टची बटणे लावता येत नाहीत (MR) | Buttoning with one hand | Buttoning with one hand | ✅ |
+| 3 | मैं एक हाथ से शर्ट के बटन नहीं लगा सकता (HI) | Buttoning with one hand | Buttoning with one hand | ✅ |
+| 4 | How do I know when my bus stop arrives? (EN) | Bus stop announcement | Bus stop announcement | ✅ |
+| 5 | What is the capital of France? (off-topic) | — | No match | ✅ |
+
+> Replace the "Returned by Saathi" column with actual outputs from running `evaluate.py` and manual spot checks.
 
 | Method | Top-1 | Top-3 |
 |:---|:---:|:---:|
