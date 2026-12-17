@@ -2,7 +2,7 @@
 
 > Everyday help for people with disabilities — describe a problem in your own words and find practical steps, assistive aids, and a ready-to-show sentence. Built on **Param 2 Embedding**, the only AI model in the product.
 
-Built solo for the **BharatGen Embeddathon 2026** (Techfest, IIT Bombay).
+Built solo for the **BharatGen Embeddathon 2026**.
 
 ---
 
@@ -190,7 +190,7 @@ The API key is read from `backend/.env`, which is listed in `.gitignore` and is 
 - [ ] Have experts (occupational therapists, doctors, disability organisations) review the draft entries
 - [ ] Replace placeholder sources with exact official links
 - [ ] Run `evaluate.py`, tune `MIN_SCORE`, and paste results into this README
-- [ ] Add more Indian languages supported by Param 2
+- [ ] Add more LLM models in future.
 - [ ] Add a "needs a solution" list grouping unanswered questions by meaning
 - [ ] Add more categories (government schemes, digital access, etc.)
 
