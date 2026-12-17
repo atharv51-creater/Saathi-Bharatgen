@@ -55,6 +55,71 @@ This is the heart of Saathi:
 
 ---
 
+## 🏗️ System Architecture
+
+Saathi is a small, dependency-light product. **Param 2 Embedding (BharatGen)** is the only AI model — it is never used to generate text, only to turn text into vectors for meaning-based matching.
+
+```mermaid
+flowchart TB
+    subgraph CLIENT["CLIENT (React + Vite)"]
+        U[User<br/>types a problem in<br/>English, Hindi or Marathi]
+        S[Search page<br/>category, answer language,<br/>112 emergency button]
+        R[Result cards<br/>steps, aids, ready sentence,<br/>source and review note]
+    end
+
+    subgraph API["API (FastAPI)"]
+        P[POST /search<br/>checks the input<br/>(2 to 300 characters)]
+        E[embed()<br/>the only model call<br/>in the product]
+        SS[Similarity search<br/>NumPy cosine score, best of<br/>3 languages per entry, top 3]
+        D{{Score at least<br/>MIN_SCORE?}}
+    end
+
+    subgraph CONTENT["CONTENT AND INDEX"]
+        VI[Vector index (memory)<br/>120 vectors, built on<br/>the first search]
+        J[entries.json<br/>40 entries, 4 categories,<br/>English, Hindi, Marathi]
+    end
+
+    subgraph EXT["EXTERNAL"]
+        PA[Param 2 Embedding API<br/>BharatGen, the only AI model]
+    end
+
+    U -->|1| S
+    S -->|2| P
+    P -->|3| E
+    E -->|4| PA
+    E -.->|4b| J
+    E -->|5| SS
+    SS -->|6| VI
+    SS -->|7| D
+    D -->|8a yes| J
+    D -->|8b no| R
+    J -->|9| R
+
+    classDef modelCall fill:#f9e79f,stroke:#d4ac0d,stroke-width:2px;
+    classDef stored fill:#d5e8d4,stroke:#82b366,stroke-width:2px;
+    class E,PA modelCall;
+    class VI,J stored;
+```
+
+### How a search flows
+
+| Step | What happens |
+|:---|:---|
+| **1** | The user types a problem and picks a category and the answer language. |
+| **2** | The page sends the question to `POST /search` on the backend. |
+| **3** | The backend checks the input and passes the question to `embed()`. |
+| **4** | `embed()` calls Param 2 Embedding, the only AI model. On the first search it also embeds all entries in three languages to build the index. |
+| **5** | The question's vector goes to the similarity search. |
+| **6** | The stored entry vectors are compared with it by cosine similarity. Each entry keeps its best score across its three languages. |
+| **7** | The top 3 scores are checked against `MIN_SCORE`. |
+| **8a** | Entries above the limit are looked up in `entries.json`. |
+| **8b** | If none pass, the page shows a no-match message instead of a weak answer. |
+| **9** | The text in the chosen language is returned and shown as result cards. |
+
+> **Model calls:** `embed()` → Param 2 Embedding API only. Nothing else calls a model — no LLM, no re-ranker, no generated text.
+
+---
+
 ## 🏗️ How it works
 
 ```
