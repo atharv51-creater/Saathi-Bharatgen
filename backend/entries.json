@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "button",
+  "category": "home",
+  "source": "Common practice; confirm with an occupational therapist",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Buttoning with one hand",
+    "problem": "I cannot button my shirt with one hand",
+    "steps": "Try a button hook, or replace buttons with velcro.",
+    "aids": "Button hook, velcro",
+    "say": "Can you help me with this button?"
+   },
+   "hi": {
+    "title": "एक हाथ से बटन लगाना",
+    "problem": "मैं एक हाथ से शर्ट के बटन नहीं लगा सकता",
+    "steps": "बटन हुक आज़माएँ या बटन की जगह वेल्क्रो लगवाएँ।",
+    "aids": "बटन हुक, वेल्क्रो",
+    "say": "क्या आप यह बटन लगाने में मदद करेंगे?"
+   },
+   "mr": {
+    "title": "एका हाताने बटण लावणे",
+    "problem": "मला एका हाताने शर्टची बटणे लावता येत नाहीत",
+    "steps": "बटण हुक वापरा किंवा बटणांऐवजी वेल्क्रो लावा.",
+    "aids": "बटण हुक, वेल्क्रो",
+    "say": "हे बटण लावायला मदत कराल का?"
+   }
+  }
+ },
+ {
+  "id": "cook1",
+  "category": "home",
+  "source": "Common practice; confirm with an occupational therapist",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Cooking with one hand",
+    "problem": "I have one working hand and find cooking hard",
+    "steps": "Put a non-slip mat under the board, use a rocker knife, and ask someone to set up first.",
+    "aids": "Non-slip mat, rocker knife, jar opener",
+    "say": "Please hold this while I cut."
+   },
+   "hi": {
+    "title": "एक हाथ से खाना बनाना",
+    "problem": "मेरा एक ही हाथ काम करता है और खाना बनाना मुश्किल है",
+    "steps": "बोर्ड के नीचे फिसलनरोधी मैट रखें, रॉकर चाकू इस्तेमाल करें और पहले किसी से तैयारी करवा लें।",
+    "aids": "फिसलनरोधी मैट, रॉकर चाकू, जार ओपनर",
+    "say": "कृपया इसे पकड़ लीजिए, मैं काटता हूँ।"
+   },
+   "mr": {
+    "title": "एका हाताने स्वयंपाक",
+    "problem": "माझा एकच हात चालतो आणि स्वयंपाक करणे कठीण जाते",
+    "steps": "बोर्डखाली न घसरणारी चटई ठेवा, रॉकर सुरी वापरा आणि आधी कोणाकडून तयारी करून घ्या.",
+    "aids": "न घसरणारी चटई, रॉकर सुरी, बरणी उघडणारे साधन",
+    "say": "कृपया हे धरा, मी कापतो."
+   }
+  }
+ },
+ {
+  "id": "shoes",
+  "category": "home",
+  "source": "Common practice; confirm with an occupational therapist",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Wearing shoes without bending",
+    "problem": "I cannot bend down to wear shoes",
+    "steps": "Use slip-on shoes or elastic laces and a long shoehorn.",
+    "aids": "Long shoehorn, elastic laces",
+    "say": "Could you help me put on my shoes?"
+   },
+   "hi": {
+    "title": "झुके बिना जूते पहनना",
+    "problem": "मैं झुककर जूते नहीं पहन सकता",
+    "steps": "बिना फीते वाले जूते या इलास्टिक फीते और लंबा शू-हॉर्न इस्तेमाल करें।",
+    "aids": "लंबा शू-हॉर्न, इलास्टिक फीते",
+    "say": "क्या आप मुझे जूते पहनाने में मदद करेंगे?"
+   },
+   "mr": {
+    "title": "वाकल्याशिवाय बूट घालणे",
+    "problem": "मला वाकून बूट घालता येत नाहीत",
+    "steps": "फिता नसलेले बूट किंवा लवचिक फिती आणि लांब शू-हॉर्न वापरा.",
+    "aids": "लांब शू-हॉर्न, लवचिक फिती",
+    "say": "बूट घालायला मदत कराल का?"
+   }
+  }
+ },
+ {
+  "id": "bath",
+  "category": "home",
+  "source": "General home-safety practice; confirm with a doctor or therapist",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Bathing safely",
+    "problem": "I am afraid of slipping while bathing",
+    "steps": "Use a non-slip mat and a sturdy stool, keep soap within reach, and do not lock the door.",
+    "aids": "Non-slip mat, bath stool, grab bar",
+    "say": "Please stay nearby in case I need help."
+   },
+   "hi": {
+    "title": "सुरक्षित नहाना",
+    "problem": "नहाते समय फिसलने का डर रहता है",
+    "steps": "फिसलनरोधी मैट और मज़बूत स्टूल इस्तेमाल करें, साबुन पास रखें और दरवाज़ा अंदर से बंद न करें।",
+    "aids": "फिसलनरोधी मैट, नहाने का स्टूल, ग्रैब बार",
+    "say": "कृपया पास में रहिए, ज़रूरत पड़ सकती है।"
+   },
+   "mr": {
+    "title": "सुरक्षित अंघोळ",
+    "problem": "अंघोळ करताना घसरण्याची भीती वाटते",
+    "steps": "न घसरणारी चटई आणि मजबूत स्टूल वापरा, साबण जवळ ठेवा आणि दार आतून बंद करू नका.",
+    "aids": "न घसरणारी चटई, अंघोळीचा स्टूल, ग्रॅब बार",
+    "say": "कृपया जवळ थांबा, मदत लागू शकते."
+   }
+  }
+ },
+ {
+  "id": "pills",
+  "category": "home",
+  "source": "General practice; confirm with your doctor or pharmacist",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Taking medicines on time",
+    "problem": "I cannot see and mix up my medicines",
+    "steps": "Use a weekly pill box, mark bottles with rubber bands, and ask a family member to fill it each week.",
+    "aids": "Weekly pill box, rubber bands, phone alarm",
+    "say": "Please read this medicine label for me."
+   },
+   "hi": {
+    "title": "समय पर दवा लेना",
+    "problem": "मुझे दिखाई नहीं देता और दवाइयाँ आपस में मिल जाती हैं",
+    "steps": "साप्ताहिक पिल बॉक्स इस्तेमाल करें, बोतलों पर रबर बैंड से निशान लगाएँ और घर के किसी सदस्य से हर हफ़्ते भरवाएँ।",
+    "aids": "साप्ताहिक पिल बॉक्स, रबर बैंड, फ़ोन अलार्म",
+    "say": "कृपया इस दवा का लेबल पढ़कर बताइए।"
+   },
+   "mr": {
+    "title": "वेळेवर औषधे घेणे",
+    "problem": "मला दिसत नाही आणि औषधे एकमेकांत मिसळतात",
+    "steps": "आठवड्याचा पिल बॉक्स वापरा, बाटल्यांवर रबर बँडने खूण करा आणि घरच्या कोणाकडून दर आठवड्याला भरून घ्या.",
+    "aids": "आठवड्याचा पिल बॉक्स, रबर बँड, फोन अलार्म",
+    "say": "कृपया या औषधाचे लेबल वाचून सांगा."
+   }
+  }
+ },
+ {
+  "id": "things",
+  "category": "home",
+  "source": "Common orientation practice; confirm with a mobility trainer",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Keeping things in place",
+    "problem": "I cannot see and keep losing my things",
+    "steps": "Give every item one fixed place and ask family not to move them.",
+    "aids": "Small baskets, tactile stickers",
+    "say": "Please put it back in its place."
+   },
+   "hi": {
+    "title": "चीज़ें जगह पर रखना",
+    "problem": "मुझे दिखाई नहीं देता और सामान खो जाता है",
+    "steps": "हर चीज़ की एक तय जगह रखें और घरवालों से उसे न हिलाने को कहें।",
+    "aids": "छोटी टोकरियाँ, उभरे स्टिकर",
+    "say": "कृपया इसे इसकी जगह पर रख दीजिए।"
+   },
+   "mr": {
+    "title": "वस्तू जागेवर ठेवणे",
+    "problem": "मला दिसत नाही आणि वस्तू हरवतात",
+    "steps": "प्रत्येक वस्तूची जागा ठरवा आणि घरच्यांना ती हलवू नका असे सांगा.",
+    "aids": "लहान टोपल्या, उठावदार स्टिकर",
+    "say": "कृपया हे जागेवर ठेवा."
+   }
+  }
+ },
+ {
+  "id": "bell",
+  "category": "home",
+  "source": "Common practice; confirm at an assistive-device shop",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Knowing someone is at the door",
+    "problem": "I cannot hear the doorbell",
+    "steps": "Fit a flashing-light doorbell or a vibrating alert.",
+    "aids": "Flashing doorbell, vibrating pager",
+    "say": "Please knock firmly or send me a message."
+   },
+   "hi": {
+    "title": "दरवाज़े पर कोई है, यह जानना",
+    "problem": "मैं दरवाज़े की घंटी नहीं सुन सकता",
+    "steps": "चमकने वाली रोशनी वाली घंटी या वाइब्रेशन अलर्ट लगवाएँ।",
+    "aids": "फ्लैशिंग डोरबेल, वाइब्रेटिंग पेजर",
+    "say": "कृपया ज़ोर से दरवाज़ा खटखटाएँ या मुझे संदेश भेजें।"
+   },
+   "mr": {
+    "title": "दारात कोणी आले आहे हे कळणे",
+    "problem": "मला दारावरची घंटी ऐकू येत नाही",
+    "steps": "चमकणाऱ्या दिव्याची घंटी किंवा कंपन देणारा अलर्ट बसवा.",
+    "aids": "फ्लॅशिंग डोअरबेल, कंपन पेजर",
+    "say": "कृपया जोरात दार ठोका किंवा मला संदेश पाठवा."
+   }
+  }
+ },
+ {
+  "id": "alarm",
+  "category": "home",
+  "source": "Common practice; confirm at an assistive-device shop",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Waking up on time",
+    "problem": "I cannot hear an alarm clock",
+    "steps": "Use a vibrating alarm under the pillow or a phone or band that vibrates.",
+    "aids": "Vibrating alarm, smart band",
+    "say": "Please wake me gently at seven."
+   },
+   "hi": {
+    "title": "समय पर उठना",
+    "problem": "मैं अलार्म की आवाज़ नहीं सुन सकता",
+    "steps": "तकिए के नीचे वाइब्रेटिंग अलार्म या कंपन वाला फ़ोन या बैंड इस्तेमाल करें।",
+    "aids": "वाइब्रेटिंग अलार्म, स्मार्ट बैंड",
+    "say": "कृपया मुझे सात बजे धीरे से जगा दीजिए।"
+   },
+   "mr": {
+    "title": "वेळेवर उठणे",
+    "problem": "मला गजराचा आवाज ऐकू येत नाही",
+    "steps": "उशीखाली कंपन करणारा गजर किंवा कंपन देणारा फोन किंवा बँड वापरा.",
+    "aids": "कंपन गजर, स्मार्ट बँड",
+    "say": "कृपया मला सात वाजता हळूच उठवा."
+   }
+  }
+ },
+ {
+  "id": "reach",
+  "category": "home",
+  "source": "Common practice; confirm with an occupational therapist",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Reaching kitchen items",
+    "problem": "I use a wheelchair and cannot reach high shelves",
+    "steps": "Keep daily items on low shelves and use a reacher stick for the rest.",
+    "aids": "Reacher stick, low shelf",
+    "say": "Could you reach that item for me?"
+   },
+   "hi": {
+    "title": "रसोई का सामान उठाना",
+    "problem": "मैं व्हीलचेयर पर हूँ और ऊँची अलमारी तक नहीं पहुँच पाता",
+    "steps": "रोज़ का सामान नीचे की अलमारी में रखें और बाक़ी के लिए रीचर स्टिक इस्तेमाल करें।",
+    "aids": "रीचर स्टिक, नीचे की अलमारी",
+    "say": "क्या आप वह सामान उतार देंगे?"
+   },
+   "mr": {
+    "title": "स्वयंपाकघरातील वस्तू घेणे",
+    "problem": "मी व्हीलचेअरवर आहे आणि उंच कपाटापर्यंत पोहोचत नाही",
+    "steps": "रोजच्या वस्तू खालच्या कप्प्यात ठेवा आणि बाकीसाठी रीचर स्टिक वापरा.",
+    "aids": "रीचर स्टिक, खालचा कप्पा",
+    "say": "ती वस्तू काढून द्याल का?"
+   }
+  }
+ },
+ {
+  "id": "dress",
+  "category": "home",
+  "source": "Common practice; confirm with an occupational therapist",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Dressing with limited arm movement",
+    "problem": "I cannot lift my arms to put on a shirt",
+    "steps": "Choose loose or front-open clothes and dress the weaker arm first.",
+    "aids": "Dressing stick, loose clothes",
+    "say": "Could you help me with my shirt?"
+   },
+   "hi": {
+    "title": "हाथ कम चलने पर कपड़े पहनना",
+    "problem": "मैं हाथ उठाकर शर्ट नहीं पहन सकता",
+    "steps": "ढीले या आगे से खुलने वाले कपड़े चुनें और कमज़ोर हाथ पहले डालें।",
+    "aids": "ड्रेसिंग स्टिक, ढीले कपड़े",
+    "say": "क्या आप मुझे शर्ट पहनने में मदद करेंगे?"
+   },
+   "mr": {
+    "title": "हात कमी हलत असताना कपडे घालणे",
+    "problem": "मला हात वर करून शर्ट घालता येत नाही",
+    "steps": "सैल किंवा पुढून उघडणारे कपडे निवडा आणि कमजोर हात आधी घाला.",
+    "aids": "ड्रेसिंग स्टिक, सैल कपडे",
+    "say": "शर्ट घालायला मदत कराल का?"
+   }
+  }
+ },
+ {
+  "id": "bus1",
+  "category": "outside",
+  "source": "Common practice; confirm with a mobility trainer",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Knowing your bus stop",
+    "problem": "I cannot see and need to know my stop",
+    "steps": "Tell the conductor when you board.",
+    "aids": "White cane",
+    "say": "I cannot see. Please tell me when my stop arrives."
+   },
+   "hi": {
+    "title": "अपना बस स्टॉप जानना",
+    "problem": "मुझे दिखाई नहीं देता, अपना स्टॉप कैसे पता करूँ",
+    "steps": "चढ़ते समय कंडक्टर को बता दें।",
+    "aids": "सफ़ेद छड़ी",
+    "say": "मुझे दिखाई नहीं देता। मेरा स्टॉप आने पर बताइए।"
+   },
+   "mr": {
+    "title": "बस थांबा ओळखणे",
+    "problem": "मला दिसत नाही, माझा थांबा कसा कळेल",
+    "steps": "चढताना कंडक्टरला सांगा.",
+    "aids": "पांढरी काठी",
+    "say": "मला दिसत नाही. माझा थांबा आला की सांगा."
+   }
+  }
+ },
+ {
+  "id": "cross",
+  "category": "outside",
+  "source": "General road-safety practice; confirm with a mobility trainer",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Crossing the road",
+    "problem": "I cannot see and need to cross a road",
+    "steps": "Wait for a helper or a signal with sound, and use a white cane so others notice you.",
+    "aids": "White cane",
+    "say": "Please help me cross the road."
+   },
+   "hi": {
+    "title": "सड़क पार करना",
+    "problem": "मुझे दिखाई नहीं देता और सड़क पार करनी है",
+    "steps": "किसी मददगार या आवाज़ वाले सिग्नल का इंतज़ार करें और सफ़ेद छड़ी रखें ताकि लोग आपको देख सकें।",
+    "aids": "सफ़ेद छड़ी",
+    "say": "कृपया सड़क पार करने में मदद कीजिए।"
+   },
+   "mr": {
+    "title": "रस्ता ओलांडणे",
+    "problem": "मला दिसत नाही आणि रस्ता ओलांडायचा आहे",
+    "steps": "मदतनीस किंवा आवाज असलेल्या सिग्नलची वाट पाहा आणि पांढरी काठी वापरा म्हणजे लोकांना तुम्ही दिसाल.",
+    "aids": "पांढरी काठी",
+    "say": "कृपया रस्ता ओलांडायला मदत करा."
+   }
+  }
+ },
+ {
+  "id": "board",
+  "category": "outside",
+  "source": "Common practice; confirm with the transport operator",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Boarding a bus in a wheelchair",
+    "problem": "I use a wheelchair and cannot board the bus",
+    "steps": "Ask the driver for help and wait for a low-floor bus where available.",
+    "aids": "Portable ramp",
+    "say": "Could you help me board with my wheelchair?"
+   },
+   "hi": {
+    "title": "व्हीलचेयर से बस में चढ़ना",
+    "problem": "मैं व्हीलचेयर पर हूँ और बस में चढ़ नहीं पाता",
+    "steps": "ड्राइवर से मदद माँगें और जहाँ उपलब्ध हो वहाँ लो-फ़्लोर बस का इंतज़ार करें।",
+    "aids": "पोर्टेबल रैम्प",
+    "say": "क्या आप व्हीलचेयर के साथ चढ़ने में मदद करेंगे?"
+   },
+   "mr": {
+    "title": "व्हीलचेअरने बसमध्ये चढणे",
+    "problem": "मी व्हीलचेअरवर आहे आणि बसमध्ये चढता येत नाही",
+    "steps": "चालकाकडे मदत मागा आणि उपलब्ध असेल तिथे लो-फ्लोअर बसची वाट पाहा.",
+    "aids": "पोर्टेबल रॅम्प",
+    "say": "व्हीलचेअरसह चढायला मदत कराल का?"
+   }
+  }
+ },
+ {
+  "id": "rail",
+  "category": "outside",
+  "source": "Indian Railways concession rules; confirm at the booking counter",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Railway ticket concession",
+    "problem": "I want a railway ticket concession",
+    "steps": "Carry your disability certificate and ID, and ask at the booking counter which concession applies.",
+    "aids": "Disability certificate, ID card",
+    "say": "I have a disability certificate. Which concession can I get?"
+   },
+   "hi": {
+    "title": "रेल टिकट में रियायत",
+    "problem": "मुझे रेल टिकट में रियायत चाहिए",
+    "steps": "विकलांगता प्रमाणपत्र और पहचान पत्र साथ रखें और बुकिंग काउंटर पर पूछें कि कौन सी रियायत मिलेगी।",
+    "aids": "विकलांगता प्रमाणपत्र, पहचान पत्र",
+    "say": "मेरे पास विकलांगता प्रमाणपत्र है। मुझे कौन सी रियायत मिल सकती है?"
+   },
+   "mr": {
+    "title": "रेल्वे तिकिटात सवलत",
+    "problem": "मला रेल्वे तिकिटात सवलत हवी आहे",
+    "steps": "अपंगत्व प्रमाणपत्र आणि ओळखपत्र सोबत ठेवा आणि कोणती सवलत मिळेल ते तिकीट काउंटरवर विचारा.",
+    "aids": "अपंगत्व प्रमाणपत्र, ओळखपत्र",
+    "say": "माझ्याकडे अपंगत्व प्रमाणपत्र आहे. मला कोणती सवलत मिळेल?"
+   }
+  }
+ },
+ {
+  "id": "platform",
+  "category": "outside",
+  "source": "Common practice; confirm with station staff",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Finding my platform",
+    "problem": "I cannot hear station announcements",
+    "steps": "Check the display boards or the railway app, or ask staff to write the platform number.",
+    "aids": "Railway app, small notebook",
+    "say": "I cannot hear. Please write the platform number."
+   },
+   "hi": {
+    "title": "अपना प्लेटफ़ॉर्म ढूँढना",
+    "problem": "मैं स्टेशन की घोषणाएँ नहीं सुन सकता",
+    "steps": "डिस्प्ले बोर्ड या रेलवे ऐप देखें, या स्टाफ़ से प्लेटफ़ॉर्म नंबर लिखवा लें।",
+    "aids": "रेलवे ऐप, छोटी नोटबुक",
+    "say": "मैं सुन नहीं सकता। कृपया प्लेटफ़ॉर्म नंबर लिख दीजिए।"
+   },
+   "mr": {
+    "title": "फलाट शोधणे",
+    "problem": "मला स्थानकावरच्या घोषणा ऐकू येत नाहीत",
+    "steps": "डिस्प्ले बोर्ड किंवा रेल्वे अॅप पाहा किंवा कर्मचाऱ्यांना फलाट क्रमांक लिहून द्यायला सांगा.",
+    "aids": "रेल्वे अॅप, लहान वही",
+    "say": "मला ऐकू येत नाही. कृपया फलाट क्रमांक लिहून द्या."
+   }
+  }
+ },
+ {
+  "id": "lost",
+  "category": "outside",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Asking directions without speaking",
+    "problem": "I cannot speak and I am lost",
+    "steps": "Show your destination written on your phone to someone nearby.",
+    "aids": "Phone notes",
+    "say": "I cannot speak. Please show me the way to this place."
+   },
+   "hi": {
+    "title": "बोले बिना रास्ता पूछना",
+    "problem": "मैं बोल नहीं सकता और रास्ता भटक गया हूँ",
+    "steps": "फ़ोन पर लिखा गंतव्य पास के किसी व्यक्ति को दिखाएँ।",
+    "aids": "फ़ोन नोट्स",
+    "say": "मैं बोल नहीं सकता। कृपया इस जगह का रास्ता बताइए।"
+   },
+   "mr": {
+    "title": "न बोलता रस्ता विचारणे",
+    "problem": "मला बोलता येत नाही आणि मी रस्ता चुकलो आहे",
+    "steps": "फोनवर लिहिलेले ठिकाण जवळच्या व्यक्तीला दाखवा.",
+    "aids": "फोन नोट्स",
+    "say": "मला बोलता येत नाही. कृपया या ठिकाणचा रस्ता दाखवा."
+   }
+  }
+ },
+ {
+  "id": "fare",
+  "category": "outside",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Agreeing the auto fare",
+    "problem": "I cannot speak and need to settle the fare",
+    "steps": "Type the destination and agree the fare in writing before you start.",
+    "aids": "Phone calculator",
+    "say": "Please type the fare on my phone."
+   },
+   "hi": {
+    "title": "ऑटो का किराया तय करना",
+    "problem": "मैं बोल नहीं सकता और किराया तय करना है",
+    "steps": "चलने से पहले गंतव्य लिखें और किराया लिखकर तय कर लें।",
+    "aids": "फ़ोन कैलकुलेटर",
+    "say": "कृपया किराया मेरे फ़ोन पर लिख दीजिए।"
+   },
+   "mr": {
+    "title": "रिक्षाचे भाडे ठरवणे",
+    "problem": "मला बोलता येत नाही आणि भाडे ठरवायचे आहे",
+    "steps": "निघण्यापूर्वी ठिकाण लिहा आणि भाडे लिहून ठरवा.",
+    "aids": "फोन कॅल्क्युलेटर",
+    "say": "कृपया भाडे माझ्या फोनवर लिहा."
+   }
+  }
+ },
+ {
+  "id": "shop",
+  "category": "outside",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Shopping when I cannot walk far",
+    "problem": "I cannot walk far to the shops",
+    "steps": "Ask nearby shops about home delivery or send a helper with a written list.",
+    "aids": "Written list, phone",
+    "say": "Can you deliver this to my home?"
+   },
+   "hi": {
+    "title": "दूर चल न पाने पर ख़रीदारी",
+    "problem": "मैं दुकानों तक दूर चलकर नहीं जा सकता",
+    "steps": "पास की दुकानों से होम डिलीवरी के बारे में पूछें या सूची देकर किसी को भेजें।",
+    "aids": "लिखी सूची, फ़ोन",
+    "say": "क्या आप यह सामान मेरे घर पहुँचा सकते हैं?"
+   },
+   "mr": {
+    "title": "दूर चालता न येताना खरेदी",
+    "problem": "मला दुकानांपर्यंत लांब चालत जाता येत नाही",
+    "steps": "जवळच्या दुकानांत घरपोच सेवेबद्दल विचारा किंवा यादी देऊन कोणाला पाठवा.",
+    "aids": "लिहिलेली यादी, फोन",
+    "say": "हे सामान माझ्या घरी पोहोचवाल का?"
+   }
+  }
+ },
+ {
+  "id": "stairs",
+  "category": "outside",
+  "source": "Common practice; confirm with a physiotherapist",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Dealing with stairs",
+    "problem": "I find stairs hard to climb",
+    "steps": "Ask for a lift or ramp entrance, rest on landings, and hold the handrail.",
+    "aids": "Handrail, walking stick",
+    "say": "Is there a lift or a ramp?"
+   },
+   "hi": {
+    "title": "सीढ़ियों से निपटना",
+    "problem": "मुझे सीढ़ियाँ चढ़ना मुश्किल लगता है",
+    "steps": "लिफ़्ट या रैम्प वाले रास्ते के बारे में पूछें, बीच में रुककर आराम करें और रेलिंग पकड़ें।",
+    "aids": "रेलिंग, छड़ी",
+    "say": "क्या यहाँ लिफ़्ट या रैम्प है?"
+   },
+   "mr": {
+    "title": "जिन्यांचा सामना",
+    "problem": "मला जिने चढणे कठीण जाते",
+    "steps": "लिफ्ट किंवा रॅम्पच्या मार्गाबद्दल विचारा, मध्ये थांबून विश्रांती घ्या आणि कठडा धरा.",
+    "aids": "कठडा, काठी",
+    "say": "येथे लिफ्ट किंवा रॅम्प आहे का?"
+   }
+  }
+ },
+ {
+  "id": "crowd",
+  "category": "outside",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Staying safe in a crowd",
+    "problem": "I am afraid of being pushed in a crowd",
+    "steps": "Go at quiet hours and keep a helper nearby.",
+    "aids": "Whistle, ID card",
+    "say": "Please give me some space."
+   },
+   "hi": {
+    "title": "भीड़ में सुरक्षित रहना",
+    "problem": "भीड़ में धक्का लगने का डर रहता है",
+    "steps": "कम भीड़ वाले समय पर जाएँ और किसी मददगार को पास रखें।",
+    "aids": "सीटी, पहचान पत्र",
+    "say": "कृपया मुझे थोड़ी जगह दीजिए।"
+   },
+   "mr": {
+    "title": "गर्दीत सुरक्षित राहणे",
+    "problem": "गर्दीत धक्का लागण्याची भीती वाटते",
+    "steps": "कमी गर्दीच्या वेळी जा आणि मदतनीस जवळ ठेवा.",
+    "aids": "शिट्टी, ओळखपत्र",
+    "say": "कृपया मला थोडी जागा द्या."
+   }
+  }
+ },
+ {
+  "id": "bank1",
+  "category": "bank",
+  "source": "Common practice; confirm with the bank branch",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Speaking at the bank",
+    "problem": "I cannot speak and need help at the bank",
+    "steps": "Show the sentence below at the counter.",
+    "aids": "Notepad, phone notes",
+    "say": "I cannot speak. Please write your reply for me."
+   },
+   "hi": {
+    "title": "बैंक में बात करना",
+    "problem": "मैं बोल नहीं सकता और बैंक में मदद चाहिए",
+    "steps": "नीचे का वाक्य काउंटर पर दिखाएँ।",
+    "aids": "नोटपैड, फ़ोन नोट्स",
+    "say": "मैं बोल नहीं सकता। कृपया जवाब लिखकर दें।"
+   },
+   "mr": {
+    "title": "बँकेत संवाद साधणे",
+    "problem": "मला बोलता येत नाही आणि बँकेत मदत हवी आहे",
+    "steps": "खालील वाक्य काउंटरवर दाखवा.",
+    "aids": "वही, फोन नोट्स",
+    "say": "मला बोलता येत नाही. कृपया उत्तर लिहून द्या."
+   }
+  }
+ },
+ {
+  "id": "sign",
+  "category": "bank",
+  "source": "Bank practice; confirm with the branch",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Signing without a hand",
+    "problem": "I cannot sign with my hand",
+    "steps": "Ask the branch whether a thumb impression with a witness is accepted.",
+    "aids": "Ink pad, witness",
+    "say": "I cannot sign. Can I give a thumb impression?"
+   },
+   "hi": {
+    "title": "हाथ के बिना हस्ताक्षर",
+    "problem": "मैं हाथ से हस्ताक्षर नहीं कर सकता",
+    "steps": "शाखा से पूछें कि गवाह के साथ अँगूठे का निशान चलेगा या नहीं।",
+    "aids": "स्याही पैड, गवाह",
+    "say": "मैं हस्ताक्षर नहीं कर सकता। क्या मैं अँगूठे का निशान दे सकता हूँ?"
+   },
+   "mr": {
+    "title": "हाताशिवाय सही करणे",
+    "problem": "मला हाताने सही करता येत नाही",
+    "steps": "साक्षीदारासह अंगठ्याचा ठसा चालतो का ते शाखेत विचारा.",
+    "aids": "शाईचे पॅड, साक्षीदार",
+    "say": "मला सही करता येत नाही. मी अंगठ्याचा ठसा देऊ का?"
+   }
+  }
+ },
+ {
+  "id": "queue",
+  "category": "bank",
+  "source": "Common practice; confirm with the branch",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Avoiding long queues",
+    "problem": "I cannot stand in a long queue",
+    "steps": "Ask staff for a seat and priority service.",
+    "aids": "Token slip",
+    "say": "Could I please get priority service?"
+   },
+   "hi": {
+    "title": "लंबी कतार से बचना",
+    "problem": "मैं लंबी कतार में खड़ा नहीं रह सकता",
+    "steps": "कर्मचारी से बैठने की जगह और प्राथमिकता सेवा माँगें।",
+    "aids": "टोकन पर्ची",
+    "say": "क्या मुझे प्राथमिकता से सेवा मिल सकती है?"
+   },
+   "mr": {
+    "title": "लांब रांग टाळणे",
+    "problem": "मला लांब रांगेत उभे राहता येत नाही",
+    "steps": "कर्मचाऱ्यांकडे बसायला जागा आणि प्राधान्य सेवा मागा.",
+    "aids": "टोकन चिठ्ठी",
+    "say": "मला प्राधान्याने सेवा मिळेल का?"
+   }
+  }
+ },
+ {
+  "id": "atm",
+  "category": "bank",
+  "source": "RBI and bank guidance; confirm with the branch",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Using an ATM",
+    "problem": "I cannot see the ATM screen",
+    "steps": "Use an ATM with audio and raised keys or go to the branch counter. Never tell anyone your PIN.",
+    "aids": "Audio ATM, raised keypad",
+    "say": "Could you guide me to the audio ATM?"
+   },
+   "hi": {
+    "title": "एटीएम इस्तेमाल करना",
+    "problem": "मुझे एटीएम की स्क्रीन दिखाई नहीं देती",
+    "steps": "ऑडियो और उभरे बटन वाला एटीएम इस्तेमाल करें या बैंक काउंटर पर जाएँ। अपना पिन किसी को न बताएँ।",
+    "aids": "ऑडियो एटीएम, उभरा कीपैड",
+    "say": "क्या आप मुझे ऑडियो एटीएम तक ले जाएँगे?"
+   },
+   "mr": {
+    "title": "एटीएम वापरणे",
+    "problem": "मला एटीएमची स्क्रीन दिसत नाही",
+    "steps": "ऑडिओ आणि उठावदार बटणे असलेले एटीएम वापरा किंवा बँकेच्या काउंटरवर जा. तुमचा पिन कोणालाही सांगू नका.",
+    "aids": "ऑडिओ एटीएम, उठावदार कीपॅड",
+    "say": "मला ऑडिओ एटीएमपर्यंत न्याल का?"
+   }
+  }
+ },
+ {
+  "id": "otp",
+  "category": "bank",
+  "source": "RBI public awareness guidance",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Avoiding OTP fraud",
+    "problem": "Someone asked me for my OTP",
+    "steps": "Never share your OTP, PIN or card number. The bank never asks for them. Call your bank's official number.",
+    "aids": "Bank helpline",
+    "say": "I will not share my OTP."
+   },
+   "hi": {
+    "title": "ओटीपी धोखाधड़ी से बचना",
+    "problem": "किसी ने मुझसे मेरा ओटीपी माँगा",
+    "steps": "ओटीपी, पिन या कार्ड नंबर कभी न बताएँ। बैंक ये कभी नहीं माँगता। बैंक के आधिकारिक नंबर पर फ़ोन करें।",
+    "aids": "बैंक हेल्पलाइन",
+    "say": "मैं अपना ओटीपी नहीं बताऊँगा।"
+   },
+   "mr": {
+    "title": "ओटीपी फसवणूक टाळणे",
+    "problem": "कोणीतरी माझा ओटीपी मागितला",
+    "steps": "ओटीपी, पिन किंवा कार्ड क्रमांक कधीही सांगू नका. बँक ते कधीही मागत नाही. बँकेच्या अधिकृत क्रमांकावर फोन करा.",
+    "aids": "बँक हेल्पलाइन",
+    "say": "मी माझा ओटीपी सांगणार नाही."
+   }
+  }
+ },
+ {
+  "id": "form",
+  "category": "bank",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Filling in forms",
+    "problem": "I cannot fill in the bank form",
+    "steps": "Ask staff or a trusted person to fill it in, and check every detail before you sign.",
+    "aids": "Form guide",
+    "say": "Could you read this form to me and fill it in?"
+   },
+   "hi": {
+    "title": "फ़ॉर्म भरना",
+    "problem": "मैं बैंक का फ़ॉर्म नहीं भर सकता",
+    "steps": "कर्मचारी या किसी भरोसेमंद व्यक्ति से भरवाएँ और हस्ताक्षर से पहले हर जानकारी जाँच लें।",
+    "aids": "फ़ॉर्म गाइड",
+    "say": "क्या आप यह फ़ॉर्म पढ़कर मेरे लिए भर देंगे?"
+   },
+   "mr": {
+    "title": "अर्ज भरणे",
+    "problem": "मला बँकेचा अर्ज भरता येत नाही",
+    "steps": "कर्मचारी किंवा विश्वासू व्यक्तीकडून भरून घ्या आणि सही करण्यापूर्वी प्रत्येक माहिती तपासा.",
+    "aids": "अर्ज मार्गदर्शक",
+    "say": "हा अर्ज वाचून माझ्यासाठी भराल का?"
+   }
+  }
+ },
+ {
+  "id": "doctor",
+  "category": "bank",
+  "source": "Common practice; confirm with the hospital",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Explaining symptoms to a doctor",
+    "problem": "I cannot speak and need to see a doctor",
+    "steps": "Write your symptoms, medicines and allergies in a note before you go.",
+    "aids": "Phone notes, printed note",
+    "say": "I cannot speak. Please read my note."
+   },
+   "hi": {
+    "title": "डॉक्टर को लक्षण बताना",
+    "problem": "मैं बोल नहीं सकता और डॉक्टर को दिखाना है",
+    "steps": "जाने से पहले अपने लक्षण, दवाइयाँ और एलर्जी एक नोट में लिख लें।",
+    "aids": "फ़ोन नोट्स, छपा हुआ नोट",
+    "say": "मैं बोल नहीं सकता। कृपया मेरा नोट पढ़िए।"
+   },
+   "mr": {
+    "title": "डॉक्टरांना लक्षणे सांगणे",
+    "problem": "मला बोलता येत नाही आणि डॉक्टरांना दाखवायचे आहे",
+    "steps": "जाण्यापूर्वी लक्षणे, औषधे आणि अॅलर्जी एका चिठ्ठीत लिहा.",
+    "aids": "फोन नोट्स, छापलेली चिठ्ठी",
+    "say": "मला बोलता येत नाही. कृपया माझी चिठ्ठी वाचा."
+   }
+  }
+ },
+ {
+  "id": "hospital",
+  "category": "bank",
+  "source": "Common practice; confirm with the hospital",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Hospital visit when deaf",
+    "problem": "I cannot hear my name being called",
+    "steps": "Tell reception to tap you or show a card instead of calling your name.",
+    "aids": "Alert card",
+    "say": "I cannot hear. Please tap me when it is my turn."
+   },
+   "hi": {
+    "title": "बहरे होने पर अस्पताल जाना",
+    "problem": "मैं अपना नाम पुकारा जाना नहीं सुन सकता",
+    "steps": "रिसेप्शन पर कहें कि नाम पुकारने की जगह आपको छू दें या कार्ड दिखाएँ।",
+    "aids": "सूचना कार्ड",
+    "say": "मैं सुन नहीं सकता। मेरी बारी आने पर कृपया मुझे छू दीजिए।"
+   },
+   "mr": {
+    "title": "कर्णबधिर असताना रुग्णालयात जाणे",
+    "problem": "माझे नाव पुकारलेले मला ऐकू येत नाही",
+    "steps": "रिसेप्शनवर सांगा की नाव पुकारण्याऐवजी तुम्हाला स्पर्श करावा किंवा कार्ड दाखवावे.",
+    "aids": "सूचना कार्ड",
+    "say": "मला ऐकू येत नाही. माझी पाळी आली की कृपया मला स्पर्श करा."
+   }
+  }
+ },
+ {
+  "id": "cert",
+  "category": "bank",
+  "source": "Rights of Persons with Disabilities Act 2016; confirm locally",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Getting a disability certificate",
+    "problem": "I need a disability certificate",
+    "steps": "Visit the government hospital's certificate board with ID, photos and medical records, and ask staff for the current requirements.",
+    "aids": "ID, photos, medical records",
+    "say": "Where do I apply for a disability certificate?"
+   },
+   "hi": {
+    "title": "विकलांगता प्रमाणपत्र बनवाना",
+    "problem": "मुझे विकलांगता प्रमाणपत्र बनवाना है",
+    "steps": "पहचान पत्र, फ़ोटो और मेडिकल रिकॉर्ड लेकर सरकारी अस्पताल के प्रमाणपत्र बोर्ड में जाएँ और मौजूदा नियम पूछ लें।",
+    "aids": "पहचान पत्र, फ़ोटो, मेडिकल रिकॉर्ड",
+    "say": "विकलांगता प्रमाणपत्र के लिए आवेदन कहाँ करूँ?"
+   },
+   "mr": {
+    "title": "अपंगत्व प्रमाणपत्र मिळवणे",
+    "problem": "मला अपंगत्व प्रमाणपत्र हवे आहे",
+    "steps": "ओळखपत्र, फोटो आणि वैद्यकीय कागदपत्रे घेऊन सरकारी रुग्णालयातील प्रमाणपत्र मंडळाकडे जा आणि सध्याच्या अटी विचारा.",
+    "aids": "ओळखपत्र, फोटो, वैद्यकीय कागदपत्रे",
+    "say": "अपंगत्व प्रमाणपत्रासाठी अर्ज कुठे करायचा?"
+   }
+  }
+ },
+ {
+  "id": "pension",
+  "category": "bank",
+  "source": "Common practice; confirm with the branch",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Asking about pension",
+    "problem": "I have a question about my pension",
+    "steps": "Carry your passbook and ID, and ask the branch which desk handles pensions.",
+    "aids": "Passbook, ID card",
+    "say": "Which desk handles pensions?"
+   },
+   "hi": {
+    "title": "पेंशन के बारे में पूछना",
+    "problem": "मुझे अपनी पेंशन के बारे में पूछना है",
+    "steps": "पासबुक और पहचान पत्र साथ रखें और शाखा में पूछें कि पेंशन कौन सा काउंटर देखता है।",
+    "aids": "पासबुक, पहचान पत्र",
+    "say": "पेंशन का काम कौन सा काउंटर देखता है?"
+   },
+   "mr": {
+    "title": "पेन्शनबद्दल विचारणा",
+    "problem": "मला माझ्या पेन्शनबद्दल विचारायचे आहे",
+    "steps": "पासबुक आणि ओळखपत्र सोबत ठेवा आणि पेन्शनचे काम कोणता काउंटर पाहतो ते शाखेत विचारा.",
+    "aids": "पासबुक, ओळखपत्र",
+    "say": "पेन्शनचे काम कोणता काउंटर पाहतो?"
+   }
+  }
+ },
+ {
+  "id": "scribe1",
+  "category": "study",
+  "source": "Rights of Persons with Disabilities Act 2016; confirm with the exam office",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Getting an exam writer",
+    "problem": "I cannot hold a pen to write my exam",
+    "steps": "Ask your exam office early about a scribe and extra time.",
+    "aids": "Scribe request letter",
+    "say": "I need a scribe. What documents should I submit?"
+   },
+   "hi": {
+    "title": "परीक्षा में लेखक पाना",
+    "problem": "मैं पेन पकड़कर परीक्षा नहीं लिख सकता",
+    "steps": "परीक्षा कार्यालय से पहले ही लेखक और अतिरिक्त समय के बारे में पूछें।",
+    "aids": "लेखक के लिए आवेदन पत्र",
+    "say": "मुझे लेखक चाहिए। कौन से दस्तावेज़ जमा करूँ?"
+   },
+   "mr": {
+    "title": "परीक्षेसाठी लेखनिक मिळवणे",
+    "problem": "मला पेन धरून परीक्षा लिहिता येत नाही",
+    "steps": "परीक्षा कार्यालयात लेखनिक आणि जादा वेळेबद्दल आधीच विचारा.",
+    "aids": "लेखनिकासाठी अर्ज",
+    "say": "मला लेखनिक हवा आहे. कोणती कागदपत्रे द्यावीत?"
+   }
+  }
+ },
+ {
+  "id": "time",
+  "category": "study",
+  "source": "Rights of Persons with Disabilities Act 2016; confirm with the college",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Asking for extra exam time",
+    "problem": "I need extra time in exams",
+    "steps": "Ask the exam office early and bring your certificate.",
+    "aids": "Disability certificate",
+    "say": "I need extra time. Which form should I submit?"
+   },
+   "hi": {
+    "title": "परीक्षा में अतिरिक्त समय माँगना",
+    "problem": "मुझे परीक्षा में अतिरिक्त समय चाहिए",
+    "steps": "परीक्षा कार्यालय से पहले पूछें और प्रमाणपत्र साथ ले जाएँ।",
+    "aids": "विकलांगता प्रमाणपत्र",
+    "say": "मुझे अतिरिक्त समय चाहिए। कौन सा फ़ॉर्म भरूँ?"
+   },
+   "mr": {
+    "title": "परीक्षेत जादा वेळ मागणे",
+    "problem": "मला परीक्षेत जादा वेळ हवा आहे",
+    "steps": "परीक्षा कार्यालयात आधी विचारा आणि प्रमाणपत्र सोबत न्या.",
+    "aids": "अपंगत्व प्रमाणपत्र",
+    "say": "मला जादा वेळ हवा आहे. कोणता अर्ज भरू?"
+   }
+  }
+ },
+ {
+  "id": "read",
+  "category": "study",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Reading study material",
+    "problem": "I cannot see printed books",
+    "steps": "Ask for digital or audio versions and use your phone's screen reader.",
+    "aids": "Screen reader, audio books",
+    "say": "Could I get the notes in digital form?"
+   },
+   "hi": {
+    "title": "पढ़ाई की सामग्री पढ़ना",
+    "problem": "मैं छपी किताबें नहीं देख सकता",
+    "steps": "डिजिटल या ऑडियो रूप माँगें और फ़ोन का स्क्रीन रीडर इस्तेमाल करें।",
+    "aids": "स्क्रीन रीडर, ऑडियो किताबें",
+    "say": "क्या मुझे नोट्स डिजिटल रूप में मिल सकते हैं?"
+   },
+   "mr": {
+    "title": "अभ्यास साहित्य वाचणे",
+    "problem": "मला छापील पुस्तके दिसत नाहीत",
+    "steps": "डिजिटल किंवा ऑडिओ स्वरूप मागा आणि फोनचा स्क्रीन रीडर वापरा.",
+    "aids": "स्क्रीन रीडर, ऑडिओ पुस्तके",
+    "say": "मला नोट्स डिजिटल स्वरूपात मिळतील का?"
+   }
+  }
+ },
+ {
+  "id": "lecture",
+  "category": "study",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Following lectures when deaf",
+    "problem": "I cannot hear the lecture",
+    "steps": "Sit at the front and ask for slides or notes in advance.",
+    "aids": "Slides, shared notes",
+    "say": "Please share the slides before class."
+   },
+   "hi": {
+    "title": "बहरे होने पर लेक्चर समझना",
+    "problem": "मैं लेक्चर नहीं सुन सकता",
+    "steps": "सबसे आगे बैठें और स्लाइड या नोट्स पहले से माँगें।",
+    "aids": "स्लाइड, साझा नोट्स",
+    "say": "कृपया क्लास से पहले स्लाइड साझा कीजिए।"
+   },
+   "mr": {
+    "title": "कर्णबधिर असताना व्याख्यान समजणे",
+    "problem": "मला व्याख्यान ऐकू येत नाही",
+    "steps": "सर्वात पुढे बसा आणि स्लाइड किंवा नोट्स आधी मागा.",
+    "aids": "स्लाइड, शेअर केलेल्या नोट्स",
+    "say": "कृपया वर्गापूर्वी स्लाइड शेअर करा."
+   }
+  }
+ },
+ {
+  "id": "typing",
+  "category": "study",
+  "source": "Common practice; confirm with the college",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Using a computer without hands",
+    "problem": "I cannot use my hands to type",
+    "steps": "Try your phone or computer's built-in voice typing or a switch device, and ask for permission in advance.",
+    "aids": "Voice typing, large trackball",
+    "say": "Could I take the test using voice typing?"
+   },
+   "hi": {
+    "title": "हाथों के बिना कंप्यूटर चलाना",
+    "problem": "मैं हाथों से टाइप नहीं कर सकता",
+    "steps": "फ़ोन या कंप्यूटर की अपनी वॉइस टाइपिंग या स्विच डिवाइस आज़माएँ और पहले से अनुमति ले लें।",
+    "aids": "वॉइस टाइपिंग, बड़ा ट्रैकबॉल",
+    "say": "क्या मैं वॉइस टाइपिंग से परीक्षा दे सकता हूँ?"
+   },
+   "mr": {
+    "title": "हातांशिवाय संगणक वापरणे",
+    "problem": "मला हातांनी टाइप करता येत नाही",
+    "steps": "फोन किंवा संगणकातील व्हॉइस टायपिंग किंवा स्विच उपकरण वापरून पाहा आणि आधी परवानगी घ्या.",
+    "aids": "व्हॉइस टायपिंग, मोठा ट्रॅकबॉल",
+    "say": "मी व्हॉइस टायपिंगने परीक्षा देऊ शकतो का?"
+   }
+  }
+ },
+ {
+  "id": "notes",
+  "category": "study",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Taking notes in class",
+    "problem": "I cannot write fast enough",
+    "steps": "Ask permission to record the lecture or to get a copy of a classmate's notes.",
+    "aids": "Voice recorder",
+    "say": "May I record the lecture?"
+   },
+   "hi": {
+    "title": "कक्षा में नोट्स बनाना",
+    "problem": "मैं तेज़ी से नहीं लिख पाता",
+    "steps": "लेक्चर रिकॉर्ड करने की अनुमति या किसी सहपाठी के नोट्स की कॉपी माँगें।",
+    "aids": "वॉइस रिकॉर्डर",
+    "say": "क्या मैं लेक्चर रिकॉर्ड कर सकता हूँ?"
+   },
+   "mr": {
+    "title": "वर्गात नोट्स काढणे",
+    "problem": "मला वेगाने लिहिता येत नाही",
+    "steps": "व्याख्यान रेकॉर्ड करण्याची परवानगी किंवा वर्गमित्राच्या नोट्सची प्रत मागा.",
+    "aids": "व्हॉइस रेकॉर्डर",
+    "say": "मी व्याख्यान रेकॉर्ड करू शकतो का?"
+   }
+  }
+ },
+ {
+  "id": "interview",
+  "category": "study",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Preparing for a job interview",
+    "problem": "I worry about my job interview",
+    "steps": "Tell the employer your access needs before the interview and practise answers with a friend.",
+    "aids": "Mock interview, written list of needs",
+    "say": "Could the interview be held on the ground floor?"
+   },
+   "hi": {
+    "title": "नौकरी के इंटरव्यू की तैयारी",
+    "problem": "मुझे नौकरी के इंटरव्यू की चिंता है",
+    "steps": "इंटरव्यू से पहले नियोक्ता को अपनी ज़रूरतें बता दें और किसी दोस्त के साथ जवाबों का अभ्यास करें।",
+    "aids": "मॉक इंटरव्यू, ज़रूरतों की लिखी सूची",
+    "say": "क्या इंटरव्यू ग्राउंड फ़्लोर पर हो सकता है?"
+   },
+   "mr": {
+    "title": "नोकरीच्या मुलाखतीची तयारी",
+    "problem": "मला नोकरीच्या मुलाखतीची काळजी वाटते",
+    "steps": "मुलाखतीपूर्वी नियोक्त्याला तुमच्या गरजा सांगा आणि मित्रासोबत उत्तरांचा सराव करा.",
+    "aids": "मॉक मुलाखत, गरजांची लिहिलेली यादी",
+    "say": "मुलाखत तळमजल्यावर घेता येईल का?"
+   }
+  }
+ },
+ {
+  "id": "adjust",
+  "category": "study",
+  "source": "Rights of Persons with Disabilities Act 2016; confirm with HR",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Asking for workplace adjustments",
+    "problem": "I need a modified desk at work",
+    "steps": "Write down what you need and ask your manager or HR.",
+    "aids": "Adjustable desk, written request",
+    "say": "I need a few adjustments to work well. Can we discuss them?"
+   },
+   "hi": {
+    "title": "कार्यस्थल पर बदलाव माँगना",
+    "problem": "मुझे काम पर बदली हुई डेस्क चाहिए",
+    "steps": "जो ज़रूरी है वह लिखकर अपने मैनेजर या एचआर से कहें।",
+    "aids": "एडजस्टेबल डेस्क, लिखित अनुरोध",
+    "say": "मुझे ठीक से काम करने के लिए कुछ बदलाव चाहिए। क्या हम बात कर सकते हैं?"
+   },
+   "mr": {
+    "title": "कामाच्या जागी बदल मागणे",
+    "problem": "मला कामावर बदललेले डेस्क हवे आहे",
+    "steps": "तुम्हाला काय हवे ते लिहून व्यवस्थापक किंवा एचआरला सांगा.",
+    "aids": "बदलता येणारे डेस्क, लेखी विनंती",
+    "say": "नीट काम करण्यासाठी मला काही बदल हवे आहेत. आपण बोलू शकतो का?"
+   }
+  }
+ },
+ {
+  "id": "library",
+  "category": "study",
+  "source": "Common practice",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Using the library",
+    "problem": "I cannot reach the library shelves",
+    "steps": "Ask the librarian to fetch books for you or use the online catalogue.",
+    "aids": "Online catalogue",
+    "say": "Could you fetch this book for me?"
+   },
+   "hi": {
+    "title": "पुस्तकालय का इस्तेमाल",
+    "problem": "मैं पुस्तकालय की अलमारियों तक नहीं पहुँच पाता",
+    "steps": "लाइब्रेरियन से किताबें लाने को कहें या ऑनलाइन कैटलॉग इस्तेमाल करें।",
+    "aids": "ऑनलाइन कैटलॉग",
+    "say": "क्या आप यह किताब मेरे लिए ला देंगे?"
+   },
+   "mr": {
+    "title": "ग्रंथालयाचा वापर",
+    "problem": "मला ग्रंथालयातील कपाटांपर्यंत पोहोचता येत नाही",
+    "steps": "ग्रंथपालाला पुस्तके आणून द्यायला सांगा किंवा ऑनलाइन सूची वापरा.",
+    "aids": "ऑनलाइन सूची",
+    "say": "हे पुस्तक आणून द्याल का?"
+   }
+  }
+ },
+ {
+  "id": "skills",
+  "category": "study",
+  "source": "Common practice; confirm with a local disability office",
+  "checked": false,
+  "text": {
+   "en": {
+    "title": "Finding skill training",
+    "problem": "I want to learn a job skill",
+    "steps": "Ask a nearby disability office or ITI about training for persons with disabilities.",
+    "aids": "Training centre",
+    "say": "Do you offer courses for persons with disabilities?"
+   },
+   "hi": {
+    "title": "कौशल प्रशिक्षण ढूँढना",
+    "problem": "मैं कोई काम का हुनर सीखना चाहता हूँ",
+    "steps": "नज़दीकी विकलांगजन कार्यालय या आईटीआई से दिव्यांगजनों के प्रशिक्षण के बारे में पूछें।",
+    "aids": "प्रशिक्षण केंद्र",
+    "say": "क्या आपके यहाँ दिव्यांगजनों के लिए कोर्स हैं?"
+   },
+   "mr": {
+    "title": "कौशल्य प्रशिक्षण शोधणे",
+    "problem": "मला नोकरीसाठी एखादे कौशल्य शिकायचे आहे",
+    "steps": "जवळचे दिव्यांग कार्यालय किंवा आयटीआयमध्ये दिव्यांगांसाठीच्या प्रशिक्षणाबद्दल विचारा.",
+    "aids": "प्रशिक्षण केंद्र",
+    "say": "तुमच्याकडे दिव्यांगांसाठी अभ्यासक्रम आहेत का?"
+   }
+  }
+ }
+]
